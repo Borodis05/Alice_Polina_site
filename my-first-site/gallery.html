@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея | ГУМРФ</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo.jpg" alt="Логотип ГУМРФ" class="logo-img">
+            <h1>Государственный университет морского и речного флота имени адмирала С.О. Макарова</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="bachelor.html">Бакалавриат</a></li>
+                <li><a href="specialist.html">Специалитет</a></li>
+                <li><a href="master.html">Магистратура</a></li>
+                <li><a href="postgraduate.html">Аспирантура</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+                <li><a href="gallery.html" class="active">Галерея</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-hero gallery-hero">
+        <h1>Фотогалерея</h1>
+        <p>Жизнь нашего университета в фотографиях</p>
+    </section>
+
+    <main class="gallery-container">
+        <!-- Кнопки фильтров -->
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-filter="all">Все</button>
+            <button class="filter-btn" data-filter="students">Наши студенты</button>
+            <button class="filter-btn" data-filter="sports">Спорт</button>
+            <button class="filter-btn" data-filter="teachers">Преподаватели и занятия</button>
+        </div>
+
+        <!-- Сетка галереи -->
+        <div class="gallery-grid">
+            <div class="gallery-item" data-category="students">
+                <img src="images/gallery/students-1.jpg" alt="Студенты на лекции">
+                <div class="gallery-overlay">
+                    <h3>На лекции</h3>
+                    <p>Студенты 3-го курса, 2025 год</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="students">
+                <img src="images/gallery/students-2.jpg" alt="Защита дипломов">
+                <div class="gallery-overlay">
+                    <h3>Защита дипломов</h3>
+                    <p>Выпуск 2025 года</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="students">
+                <img src="images/gallery/students-3.jpg" alt="Студенческий совет">
+                <div class="gallery-overlay">
+                    <h3>Наши курсанты</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="students">
+                <img src="images/gallery/students-4.jpg" alt="В библиотеке">
+                <div class="gallery-overlay">
+                    <h3>В библиотеке</h3>
+                    <p>Подготовка к экзаменам</p>
+                </div>
+            </div>
+            <div class="gallery-item" data-category="students">
+                <img src="images/gallery/atudents-7.jpg" alt="Ntcn1">
+                <div class="gallery-overlay">
+                    <h3>Тест 1</h3>
+                    <p>Подготовка к экзаменам</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="students">
+                <img src="images/gallery/students-5.jpg" alt="Практика на судне">
+                <div class="gallery-overlay">
+                    <h3>Практика</h3>
+                    <p>На учебном судне</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="students">
+                <img src="images/gallery/students-6.jpg" alt="Посвящение">
+                <div class="gallery-overlay">
+                    <h3>Посвящение в студенты</h3>
+                    <p>1 сентября 2025</p>
+                </div>
+            </div>
+
+            <!-- СПОРТ -->
+            <div class="gallery-item" data-category="sports">
+                <img src="images/gallery/sports-1.jpg" alt="Бассейн">
+                <div class="gallery-overlay">
+                    <h3>Бассейн</h3>
+                    <p>Спортивный комплекс</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="sports">
+                <img src="images/gallery/sports-2.jpg" alt="Футбольная команда">
+                <div class="gallery-overlay">
+                    <h3>Футбольная команда</h3>
+                    <p>Чемпионы города</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="sports">
+                <img src="images/gallery/sports-3.jpg" alt="Парусная регата">
+                <div class="gallery-overlay">
+                    <h3>Яхтенная регата</h3>
+                    <p>Ежегодные соревнования</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="sports">
+                <img src="images/gallery/sports-4.jpg" alt="Тренажерный зал">
+                <div class="gallery-overlay">
+                    <h3>Тренажерный зал</h3>
+                    <p>Современное оборудование</p>
+                </div>
+            </div>
+
+            <!-- ПРЕПОДАВАТЕЛИ -->
+            <div class="gallery-item" data-category="teachers">
+                <img src="images/gallery/teachers-1.jpg" alt="Профессор кафедры">
+                <div class="gallery-overlay">
+                    <h3>Васин А.В.</h3>
+                    <p>Заведующий кафедрой прикадной математики</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="teachers">
+                <img src="images/gallery/teachers-2.jpg" alt="На кафедре">
+                <div class="gallery-overlay">
+                    <h3>Титова Г.В.</h3>
+                    <p>Преподаватель кафедры прикладной математики</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="teachers">
+                <img src="images/gallery/teachers-3.jpg" alt="Лабораторная работа">
+                <div class="gallery-overlay">
+                    <h3>Лабораторная работа</h3>
+                    <p>Фото с практического занятия</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="teachers">
+                <img src="images/gallery/teachers-4.jpg" alt="Конференция">
+                <div class="gallery-overlay">
+                    <h3>Научная конференция</h3>
+                    <p>Преподаватели</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Модальное окно для увеличения фото -->
+    <div id="modal" class="modal">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modal-image">
+        <div id="modal-caption"></div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Контакты</h4>
+                <p>📍 г. Санкт-Петербург, ул. Двинская, 5/7</p>
+                <p>📞 +7 (812) 123-45-67</p>
+                <p>✉️ info@gumrf.ru</p>
+            </div>
+            <div class="footer-section">
+                <h4>Приемная комиссия</h4>
+                <p>📞 +7 (812) 765-43-21</p>
+                <p>✉️ priem@gumrf.ru</p>
+                <p>🕒 Пн-Пт: 10:00 - 18:00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ГУМРФ им. адмирала С.О. Макарова</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Фильтр галереи
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Убираем active у всех кнопок
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                // Добавляем active текущей кнопке
+                this.classList.add('active');
+                
+                const filter = this.dataset.filter;
+                
+                document.querySelectorAll('.gallery-item').forEach(item => {
+                    if (filter === 'all' || item.dataset.category === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Модальное окно для увеличения фото
+        const modal = document.getElementById('modal');
+        const modalImg = document.getElementById('modal-image');
+        const modalCaption = document.getElementById('modal-caption');
+
+        document.querySelectorAll('.gallery-item img').forEach(img => {
+            img.addEventListener('click', function() {
+                modal.style.display = 'flex';
+                modalImg.src = this.src;
+                modalCaption.textContent = this.alt;
+            });
+        });
+
+        // Закрытие модального окна
+        document.querySelector('.modal-close').addEventListener('click', function() {
+            modal.style.display = 'none';
+        });
+
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
